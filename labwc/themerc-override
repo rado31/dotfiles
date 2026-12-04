@@ -1,0 +1,7 @@
+osd.bg.color: #333c43
+osd.border.color: #a7c080
+osd.border.width: 2
+osd.label.text.color: #d3c6aa
+osd.workspace-switcher.boxes.width: 24
+osd.workspace-switcher.boxes.height: 24
+osd.workspace-switcher.boxes.border.width: 2

@@ -1,0 +1,2 @@
+mako > /dev/null 2>&1 &
+wlr-randr --output DP-1 --mode 1920x1080@300.003998
